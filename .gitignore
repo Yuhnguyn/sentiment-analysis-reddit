@@ -1,0 +1,3 @@
+data/reddit_500posts_full_comments_merged.csv
+__pycache__/
+*.pyc
